@@ -3,13 +3,13 @@
 Portfólio pessoal desenvolvido para apresentar minha trajetória,
 projetos, tecnologias e conhecimentos na área de Data Engineering.
 
-## 🌐 Portfólio
+## Portfólio
 
 Acesse o portfólio:
 
 https://markalves.github.io/markalves.github.io/
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - HTML5
 - CSS3
@@ -17,7 +17,7 @@ https://markalves.github.io/markalves.github.io/
 - GitHub
 - GitHub Pages
 
-## 📁 Estrutura
+## Estrutura
 
 ```text
 markalves.github.io/
