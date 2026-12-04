@@ -1,30 +1,23 @@
-# Markalves.github.io
+# República O Caos
 
-Portfólio pessoal desenvolvido para apresentar minha trajetória,
-projetos, tecnologias e conhecimentos na área de Data Engineering.
+Site oficial da República O Caos, desenvolvido para apresentar a história da casa, divulgar melhorias realizadas e compartilhar os próximos projetos.
 
-## Portfólio
+## Objetivo
 
-Acesse o portfólio:
-
-[https://markalves.github.io/markalves.github.io/](https://markalvs.github.io/markalves.github.io/)
+Fortalecer a convivência entre moradores, amigos e apoiadores, promovendo melhorias na infraestrutura e nos espaços compartilhados da república.
 
 ## Tecnologias
 
-- HTML5
-- CSS3
-- Git
-- GitHub
+- HTML
+- CSS
+- JavaScript
 - GitHub Pages
 
-## Estrutura
+## Acesse o site
 
-```text
-markalves.github.io/
-│
-├── css/
-│   └── style.css
-│
-├── index.html
-│
-└── README.md
+[República O Caos](https://markalvs.github.io/markalves.github.io/)
+
+---
+
+**República O Caos**  
+*Si Vis Pacem, Para Bellum.*
