@@ -10,7 +10,6 @@ Fortalecer a convivência entre moradores, amigos e apoiadores, promovendo melho
 
 - HTML
 - CSS
-- JavaScript
 - GitHub Pages
 
 ## Acesse o site
