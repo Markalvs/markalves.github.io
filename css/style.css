@@ -244,3 +244,19 @@ footer strong{color:var(--white)}
   margin:14px 0 0;
   line-height:1.65;
 }
+
+/* Destaque maior para a foto do próximo projeto */
+.sofa-project{
+  grid-column:1 / -1;
+}
+.sofa-project-image{
+  width:100%;
+  max-height:none;
+  aspect-ratio:21/9;
+  object-fit:cover;
+}
+@media(max-width:760px){
+  .sofa-project-image{
+    aspect-ratio:4/3;
+  }
+}
