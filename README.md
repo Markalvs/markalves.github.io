@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # República O Caos --- Página de Apoio
 
 Página institucional criada para apresentar a República O Caos, divulgar
@@ -109,3 +110,27 @@ site**.
 A página apresenta a reforma do sofá como o próximo projeto da república,
 com orçamento estimado de **R$ 2.000,00** e barra de conclusão inicial
 em **10%**. A fotografia utilizada está em `assets/sofa.jpeg`.
+=======
+# República O Caos
+
+Site oficial da República O Caos, desenvolvido para apresentar a história da casa, divulgar melhorias realizadas e compartilhar os próximos projetos.
+
+## Objetivo
+
+Fortalecer a convivência entre moradores, amigos e apoiadores, promovendo melhorias na infraestrutura e nos espaços compartilhados da república.
+
+## Tecnologias
+
+- HTML
+- CSS
+- GitHub Pages
+
+## Acesse o site
+
+[República O Caos](https://markalvs.github.io/markalves.github.io/)
+
+---
+
+**República O Caos**  
+*Si Vis Pacem, Para Bellum.*
+>>>>>>> 5aab44480c96f4a4cc5d772530f460607b97c0ce
