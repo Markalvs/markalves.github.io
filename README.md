@@ -4,7 +4,7 @@ Site da República O Caos, criado para apresentar a casa, divulgar melhorias e c
 
 ## Objetivo
 
-Mostrar as melhorias realizadas e incentivar o apoio para novos projetos.
+Mostrar as melhorias realizadas e incentivar o apoio para novos projetos..
 
 ## Tecnologias
 
