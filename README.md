@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # República O Caos --- Página de Apoio
 
 Página institucional criada para apresentar a República O Caos, divulgar
