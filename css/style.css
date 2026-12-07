@@ -306,3 +306,36 @@ footer strong{color:var(--white)}
     object-fit:contain;
   }
 }
+
+/* Galeria com as duas fotografias do sofá lado a lado */
+.sofa-photo-gallery{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  width:100%;
+  margin:0 0 20px;
+  align-items:center;
+}
+.sofa-photo-gallery .sofa-project-image{
+  width:100%;
+  height:clamp(300px, 42vw, 620px);
+  max-height:none;
+  aspect-ratio:auto;
+  object-fit:contain;
+  object-position:center;
+  background:rgba(0,0,0,.16);
+  border-radius:14px;
+  margin:0;
+}
+@media(max-width:760px){
+  .sofa-photo-gallery{
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+  .sofa-photo-gallery .sofa-project-image{
+    height:auto;
+    max-height:none;
+    aspect-ratio:9 / 16;
+    object-fit:contain;
+  }
+}
