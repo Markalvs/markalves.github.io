@@ -201,3 +201,46 @@ footer strong{color:var(--white)}
 .no-interest-badge{display:inline-flex;align-items:center;gap:7px;margin:-3px 0 16px;padding:7px 13px;border:1px solid rgba(244,181,27,.65);border-radius:999px;background:rgba(244,181,27,.13);color:var(--gold);font-size:.78rem;font-weight:950;letter-spacing:.1em}
 .no-interest-badge:before{content:"✓";display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:var(--gold);color:#102236;font-size:.72rem;letter-spacing:0}
 @media(max-width:760px){.no-interest-badge{font-size:.74rem;margin-bottom:14px}}
+
+
+/* Próximo projeto: reforma do sofá */
+.sofa-project-image{
+  display:block;
+  width:100%;
+  max-height:420px;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  object-position:center;
+  border-radius:14px;
+  margin:0 0 18px;
+}
+.project-meta{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:12px;
+  color:var(--white);
+  font-size:.92rem;
+}
+.project-meta strong{color:var(--gold)}
+.project-meta span{color:var(--muted)}
+.progress-track{
+  height:14px;
+  overflow:hidden;
+  border-radius:999px;
+  background:rgba(255,255,255,.12);
+  border:1px solid var(--line);
+}
+.progress-fill{
+  width:10%;
+  height:100%;
+  border-radius:inherit;
+  background:linear-gradient(90deg,var(--gold),#f7d66a);
+  box-shadow:0 0 14px rgba(244,181,27,.25);
+}
+.project-description{
+  color:#d0deea;
+  margin:14px 0 0;
+  line-height:1.65;
+}
