@@ -260,3 +260,49 @@ footer strong{color:var(--white)}
     aspect-ratio:4/3;
   }
 }
+
+/* Correção definitiva: projeto e imagem ocupam toda a largura da seção */
+.change-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  width:100%;
+}
+.change-grid > .sofa-project{
+  grid-column:1 / -1;
+  width:100%;
+  min-width:0;
+  box-sizing:border-box;
+}
+.change-grid > .sofa-project .sofa-project-image{
+  display:block;
+  width:100%;
+  max-width:none;
+  height:clamp(300px, 48vw, 680px);
+  max-height:none;
+  aspect-ratio:auto;
+  object-fit:cover;
+  object-position:center;
+}
+@media(max-width:760px){
+  .change-grid > .sofa-project .sofa-project-image{
+    height:auto;
+    aspect-ratio:4/3;
+    object-fit:cover;
+  }
+}
+
+/* Exibir a fotografia completa do sofá, sem cortes */
+.change-grid > .sofa-project .sofa-project-image{
+  height:auto;
+  aspect-ratio: 3 / 2;
+  object-fit:contain;
+  object-position:center;
+  background:rgba(0,0,0,.12);
+}
+@media(max-width:760px){
+  .change-grid > .sofa-project .sofa-project-image{
+    height:auto;
+    aspect-ratio:4 / 3;
+    object-fit:contain;
+  }
+}
